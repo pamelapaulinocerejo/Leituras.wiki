@@ -1,1 +1,3 @@
-Welcome to the Leituras wiki!
+Pedagogia do Oprimido 
+
+Convite à Filosofia
